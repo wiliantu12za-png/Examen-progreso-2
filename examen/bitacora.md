@@ -1,0 +1,3 @@
+Modificar la funcion de vender boletos sin que sobre escriba los boletos ya vendidos
+Necesito que valides el codigo con los siguientes datos: asiento 5, un señor a Cuenca, pasaje completo. Asiento 6, una señora de la tercera edad, también a Cuenca. Asiento 10, un estudiante a Riobamba. Asiento 11, otra estudiante, a Ambato. Asiento 12, una persona a Ambato, completo. Después la señora del 6 se arrepintió y le devolvimos su plata. Y al ratito vendimos ese mismo asiento 6 a un señor que iba a Riobamba, pasaje completo.
+En caso de que un viaje se cancele, la funcion para retener el 10% del valor original. 
